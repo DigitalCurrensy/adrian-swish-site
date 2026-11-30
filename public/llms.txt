@@ -1,0 +1,57 @@
+# Adrian Swish
+
+> Official founder site for Adrian Swish, Digital Currensy Inc., and Label IQ AI. Live at https://www.adrianswish.xyz.
+
+This repository is a Next.js shell. Visitor-facing copy for the command center is one HTML document. Pretty URLs load that document in an iframe. The letter at /newsletter/vol-13 is rendered by its own Next.js page.
+
+This site does not sell LLM rankings.
+
+## Canonical
+
+- Origin: https://www.adrianswish.xyz
+- https://adrianswish.xyz returns HTTP 308 to https://www.adrianswish.xyz/. Checked 2026-11-30.
+
+## Pages
+
+- [Home](https://www.adrianswish.xyz/): Command center
+- [Full site document](https://www.adrianswish.xyz/exact/adrian-swish-website-code.html): Production HTML for systems 00 to 14
+- [About](https://www.adrianswish.xyz/about): Same production document
+- [AI suite](https://www.adrianswish.xyz/ai-suite): Same production document
+- [Services](https://www.adrianswish.xyz/services): Same production document
+- [Investments](https://www.adrianswish.xyz/investments): Same production document
+- [Projects](https://www.adrianswish.xyz/projects): Same production document
+- [Mixtape vault](https://www.adrianswish.xyz/mixtape-vault): Same production document
+- [Media](https://www.adrianswish.xyz/media): Same production document
+- [Video games](https://www.adrianswish.xyz/video-games): Same production document
+- [Shop](https://www.adrianswish.xyz/shop): Same production document
+- [NFT gallery](https://www.adrianswish.xyz/nft-gallery): Same production document
+- [Philanthropy](https://www.adrianswish.xyz/philanthropy): Same production document
+- [Panels](https://www.adrianswish.xyz/panels): Same production document
+- [Press](https://www.adrianswish.xyz/press): Same production document
+- [Newsletter](https://www.adrianswish.xyz/newsletter): Same production document
+- [Building In Public, Vol. 13](https://www.adrianswish.xyz/newsletter/vol-13): Letter rendered by Next.js. The Hands Are Mine Now.
+- [Contact](https://www.adrianswish.xyz/contact): Same production document
+- [Privacy policy](https://www.adrianswish.xyz/privacy-policy): Same production document
+- [Terms of service](https://www.adrianswish.xyz/terms-of-service): Same production document
+- [Cookie notice](https://www.adrianswish.xyz/cookie-notice): Same production document
+
+## Holdings
+
+- [Digital Currensy Inc.](https://www.digitalcurrensy.com): Company site. Artist distribution is there, not in this repository.
+- [Label IQ AI](https://app.labeliq.ai): Live app
+- [The U Basketball Prep Academy](https://www.theubasketballprepacademy.com): Partner site
+- [Book a call](https://adrianswish.book.kiwilaunch.com/): KiwiLaunch scheduling
+
+## Contact
+
+- Email: swish@digitalcurrensy.com
+- X: https://x.com/IAmAdrianSwish
+- Instagram: https://instagram.com/iamadrianswish
+- LinkedIn: https://www.linkedin.com/in/adrianswish/
+
+## Notes
+
+- No account system lives in this repository.
+- The production HTML is the text of the command center. Crawlers that skip iframes should read the full site document linked above.
+- This repository has no checkout code. Money, if a later surface charges, is integer cents.
+- Minors' data and Aubrei Smith's data are not published here.
